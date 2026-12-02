@@ -492,6 +492,32 @@ for (const dir of postDirs) {
 //       Always fetch the actual publish date from the source URL.
 const recommended = [
   {
+    date: "2026-11-16",
+    recommendedAt: "2026-12-02T22:40:00+08:00",
+    title: "【十字路口】【年终复盘③】用 Kimi 加速 Kimi：RSI 前夜，一个 AI  infra 人的 10 个 Aha Moments｜对话赵晨阳【视频播客】",
+    titleEn: "[Crossing] [Year-End Review ③] Accelerating Kimi with Kimi: On the Eve of RSI, 10 Aha Moments of an AI Infra Engineer | Conversation with Zhao Chenyang [Video Podcast]",
+    url: "https://www.bilibili.com/video/BV1fTsE62Ex6",
+    kind: "Video",
+    site: "Bilibili",
+    description: "",
+    thumbnail: "/recommended-reading/media/bilibili-kimi-rsi-zhao-chenyang.jpg",
+    notes: "权责统一。",
+    notesEn: "Unity of authority and responsibility.",
+  },
+  {
+    date: "2026-11-26",
+    recommendedAt: "2026-12-02T22:12:00+08:00",
+    title: "为什么2027是AI的user之年?",
+    titleEn: "Why 2027 Is the Year of the AI User?",
+    url: "https://x.com/wzenus/status/2125791556385083833",
+    kind: "Reading",
+    site: "x.com",
+    description: "",
+    thumbnail: "/recommended-reading/media/why-2027-ai-user-year.jpg",
+    notes: "认同“学着理解 user，和学着去做 open domain problem 一样，练的都是能把人的模糊判断变成明确的 verifier。”",
+    notesEn: "I agree that \"learning to understand users, just like learning to work on open-domain problems, trains the same skill: turning people's vague judgments into explicit verifiers.\"",
+  },
+  {
     date: "2025-6-12",
     recommendedAt: "2026-11-03T18:55:00+08:00",
     title: "Don’t Build Multi-Agents",
