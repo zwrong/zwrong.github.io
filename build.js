@@ -492,6 +492,19 @@ for (const dir of postDirs) {
 //       Always fetch the actual publish date from the source URL.
 const recommended = [
   {
+    date: "2026-12-15",
+    recommendedAt: "2026-12-15T21:45:00+08:00",
+    title: "大模型的游击战与农村包围城市",
+    titleEn: "LLM Guerrilla Warfare and Encircling the Cities from the Countryside",
+    url: "https://zhuanlan.zhihu.com/p/2115968317185863927",
+    kind: "Reading",
+    site: "zhuanlan.zhihu.com",
+    description: "",
+    thumbnail: "",
+    notes: "infra 看起来已经被解决了吗？",
+    notesEn: "Does it look like infra has already been solved?",
+  },
+  {
     date: "2026-11-16",
     recommendedAt: "2026-12-02T22:40:00+08:00",
     title: "【十字路口】【年终复盘③】用 Kimi 加速 Kimi：RSI 前夜，一个 AI  infra 人的 10 个 Aha Moments｜对话赵晨阳【视频播客】",
