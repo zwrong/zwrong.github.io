@@ -492,6 +492,19 @@ for (const dir of postDirs) {
 //       Always fetch the actual publish date from the source URL.
 const recommended = [
   {
+    date: "2026-12-21",
+    recommendedAt: "2026-12-25T11:42:34+08:00",
+    title: "为什么 Trading Agent 需要双工？",
+    titleEn: "Why Do Trading Agents Need Duplex?",
+    url: "https://x.com/Warren_Wu1/status/2134856351679435258",
+    kind: "Reading",
+    site: "x.com",
+    description: "",
+    thumbnail: "/recommended-reading/media/why-trading-agent-needs-duplex.jpg",
+    notes: "我们生活中处处都是全双工的例子，比如跟人对话，比如自己看书。",
+    notesEn: "Examples of full-duplex are everywhere in our lives — like having a conversation with someone, or reading a book by yourself.",
+  },
+  {
     date: "2026-12-15",
     recommendedAt: "2026-12-15T21:45:00+08:00",
     title: "大模型的游击战与农村包围城市",
