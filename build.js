@@ -492,6 +492,18 @@ for (const dir of postDirs) {
 //       Always fetch the actual publish date from the source URL.
 const recommended = [
   {
+    date: "2026-12-24",
+    recommendedAt: "2026-12-26T09:39:45+08:00",
+    title: "All Benchmarks are Slop (Except Mine)",
+    url: "https://x.com/JamesZhu1102/status/2136118961024745676",
+    kind: "Reading",
+    site: "x.com",
+    description: "",
+    thumbnail: "/recommended-reading/media/all-benchmarks-are-slop.png",
+    notes: "感觉是真正看过Trace，一步一步踩出来的坑",
+    notesEn: "It really feels like the author actually looked through the traces and worked through the pitfalls step by step.",
+  },
+  {
     date: "2026-12-21",
     recommendedAt: "2026-12-25T11:42:34+08:00",
     title: "为什么 Trading Agent 需要双工？",
